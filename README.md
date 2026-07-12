@@ -1,4 +1,4 @@
-**QUISHING DETECTOR**
+## **QUISHING DETECTOR**
 
 A real-time computer vision tool that detects physical QR code overlay tampering and checks URLs against Google's threat intelligence database. 
 What it does: Scans QR codes live via webcam, follows shortened URL redirect chains to find the actual destination, checks URLs against Google Safe Browsing API, detects physical sticker overlays using Canny edge detector, and uses weighted risk scoring to avoid false positives from camera glare.
